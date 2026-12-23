@@ -1,0 +1,21 @@
+# Local secrets & database
+.env
+*.env
+!*.env.example
+data/
+*.sqlite
+*.sqlite-*
+*.db
+uploads/
+avatars/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
